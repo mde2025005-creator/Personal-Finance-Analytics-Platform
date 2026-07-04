@@ -1,0 +1,62 @@
+date,transaction_id,description,amount,type,category,payment_mode
+2026-01-01,txn-202601-001,Monthly salary,85000,income,Income,Bank Transfer
+2026-01-02,txn-202601-002,Monthly house rent,24000,expense,Rent,Bank Transfer
+2026-01-03,txn-202601-003,Swiggy order,780,expense,Food,UPI
+2026-01-04,txn-202601-004,Amazon shopping,4200,expense,Shopping,Card
+2026-01-05,txn-202601-005,Uber ride,540,expense,Travel,UPI
+2026-01-07,txn-202601-006,Netflix subscription,649,expense,Subscriptions,Card
+2026-01-08,txn-202601-007,Electricity bill,2600,expense,Bills,UPI
+2026-01-10,txn-202601-008,SIP investment,10000,expense,Savings,Bank Transfer
+2026-01-15,txn-202601-009,Zomato dinner,1250,expense,Food,UPI
+2026-01-18,txn-202601-010,Udemy course,1799,expense,Education,Card
+2026-01-22,txn-202601-011,Apollo pharmacy,920,expense,Medical,UPI
+2026-02-01,txn-202602-001,Monthly salary,85000,income,Income,Bank Transfer
+2026-02-02,txn-202602-002,Monthly house rent,24000,expense,Rent,Bank Transfer
+2026-02-04,txn-202602-003,Swiggy order,840,expense,Food,UPI
+2026-02-06,txn-202602-004,Flipkart shopping,6100,expense,Shopping,Card
+2026-02-07,txn-202602-005,Spotify subscription,119,expense,Subscriptions,Card
+2026-02-09,txn-202602-006,Mobile bill,899,expense,Bills,UPI
+2026-02-12,txn-202602-007,Flight booking,18500,expense,Travel,Card
+2026-02-16,txn-202602-008,SIP investment,12000,expense,Savings,Bank Transfer
+2026-02-20,txn-202602-009,Restaurant dinner,2100,expense,Food,UPI
+2026-02-23,txn-202602-010,Doctor consultation,1500,expense,Medical,UPI
+2026-03-01,txn-202603-001,Monthly salary,85000,income,Income,Bank Transfer
+2026-03-02,txn-202603-002,Monthly house rent,24000,expense,Rent,Bank Transfer
+2026-03-03,txn-202603-003,Swiggy order,690,expense,Food,UPI
+2026-03-05,txn-202603-004,Myntra shopping,7200,expense,Shopping,Card
+2026-03-07,txn-202603-005,Netflix subscription,649,expense,Subscriptions,Card
+2026-03-09,txn-202603-006,Broadband bill,1299,expense,Bills,UPI
+2026-03-12,txn-202603-007,Metro recharge,500,expense,Travel,UPI
+2026-03-15,txn-202603-008,SIP investment,12000,expense,Savings,Bank Transfer
+2026-03-18,txn-202603-009,Online exam fee,2500,expense,Education,Card
+2026-03-25,txn-202603-010,Hospital lab test,3200,expense,Medical,UPI
+2026-04-01,txn-202604-001,Monthly salary,90000,income,Income,Bank Transfer
+2026-04-02,txn-202604-002,Monthly house rent,25000,expense,Rent,Bank Transfer
+2026-04-03,txn-202604-003,Zomato dinner,1350,expense,Food,UPI
+2026-04-05,txn-202604-004,Amazon shopping,8500,expense,Shopping,Card
+2026-04-07,txn-202604-005,Prime subscription,1499,expense,Subscriptions,Card
+2026-04-08,txn-202604-006,Electricity bill,3100,expense,Bills,UPI
+2026-04-11,txn-202604-007,Uber ride,650,expense,Travel,UPI
+2026-04-15,txn-202604-008,SIP investment,15000,expense,Savings,Bank Transfer
+2026-04-17,txn-202604-009,Cafe coffee,480,expense,Food,UPI
+2026-04-23,txn-202604-010,Pharmacy medicines,1800,expense,Medical,UPI
+2026-05-01,txn-202605-001,Monthly salary,90000,income,Income,Bank Transfer
+2026-05-02,txn-202605-002,Monthly house rent,25000,expense,Rent,Bank Transfer
+2026-05-03,txn-202605-003,Swiggy order,910,expense,Food,UPI
+2026-05-05,txn-202605-004,MacBook purchase,125000,expense,Shopping,Card
+2026-05-07,txn-202605-005,Netflix subscription,649,expense,Subscriptions,Card
+2026-05-09,txn-202605-006,Water bill,850,expense,Bills,UPI
+2026-05-11,txn-202605-007,Hotel booking,14500,expense,Travel,Card
+2026-05-15,txn-202605-008,SIP investment,15000,expense,Savings,Bank Transfer
+2026-05-19,txn-202605-009,Udemy course,2199,expense,Education,Card
+2026-05-22,txn-202605-010,Movie tickets,1200,expense,Entertainment,UPI
+2026-06-01,txn-202606-001,Monthly salary,90000,income,Income,Bank Transfer
+2026-06-02,txn-202606-002,Monthly house rent,25000,expense,Rent,Bank Transfer
+2026-06-03,txn-202606-003,Zomato dinner,1450,expense,Food,UPI
+2026-06-05,txn-202606-004,Amazon shopping,5400,expense,Shopping,Card
+2026-06-07,txn-202606-005,Spotify subscription,119,expense,Subscriptions,Card
+2026-06-09,txn-202606-006,Electricity bill,2900,expense,Bills,UPI
+2026-06-12,txn-202606-007,Ola ride,740,expense,Travel,UPI
+2026-06-15,txn-202606-008,SIP investment,15000,expense,Savings,Bank Transfer
+2026-06-18,txn-202606-009,College book purchase,3200,expense,Education,Card
+2026-06-23,txn-202606-010,Hospital consultation,2600,expense,Medical,UPI
