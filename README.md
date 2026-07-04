@@ -1,6 +1,6 @@
 # Real-Time Personal Finance Analytics Platform
 
-An data analytics project that ingests user-provided bank/UPI/card transactions, streams optional CSV data through Kafka, processes transactions with Spark Structured Streaming, stores clean analytics-ready data in PostgreSQL, and displays insights in a Streamlit dashboard.
+A data analytics project that ingests user-provided bank/UPI/card transactions, streams optional CSV data through Kafka, processes transactions with Spark Structured Streaming, stores clean analytics-ready data in PostgreSQL, and displays insights in a Streamlit dashboard.
 
 The app supports practical personal use through username/password registration, profile setup, direct CSV/PDF upload, scanned PDF OCR import, manual transaction entry, user-entered profile settings, editable budgets, and transaction search.
 
