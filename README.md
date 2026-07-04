@@ -1,6 +1,6 @@
 # Real-Time Personal Finance Analytics Platform
 
-An interview-ready data engineering project that ingests user-provided bank/UPI/card transactions, streams optional CSV data through Kafka, processes transactions with Spark Structured Streaming, stores clean analytics-ready data in PostgreSQL, and displays insights in a Streamlit dashboard.
+An data analytics project that ingests user-provided bank/UPI/card transactions, streams optional CSV data through Kafka, processes transactions with Spark Structured Streaming, stores clean analytics-ready data in PostgreSQL, and displays insights in a Streamlit dashboard.
 
 The app supports practical personal use through username/password registration, profile setup, direct CSV/PDF upload, scanned PDF OCR import, manual transaction entry, user-entered profile settings, editable budgets, and transaction search.
 
@@ -177,10 +177,6 @@ The importer supports common columns such as:
 - optional `transaction_id` / `reference`
 
 PDF import supports text-based PDFs and scanned/image PDFs through Tesseract OCR. Scanned statements may still need manual review because OCR can misread merchant names or symbols.
-
-## Interview Pitch
-
-> My project is a Personal Finance Analytics Platform that processes transaction data in near real time using Kafka and Spark. It categorizes expenses, stores cleaned data in PostgreSQL, and displays spending insights through a dashboard. It also predicts future expenses and gives budget alerts to help users control spending.
 
 ## Extensions
 
